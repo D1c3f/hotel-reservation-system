@@ -1,0 +1,54 @@
+{
+    "hotel_name": "Sunrise Hotel",
+    "rooms": [
+        {
+            "type": "SingleRoom",
+            "room_number": "101",
+            "price_per_night": 60.0,
+            "capacity": 1,
+            "is_reserved": false
+        },
+        {
+            "type": "DoubleRoom",
+            "room_number": "202",
+            "price_per_night": 95.0,
+            "capacity": 2,
+            "is_reserved": true
+        },
+        {
+            "type": "SuiteRoom",
+            "room_number": "303",
+            "price_per_night": 180.0,
+            "capacity": 4,
+            "is_reserved": false,
+            "has_jacuzzi": true
+        }
+    ],
+    "guests": [
+        {
+            "guest_id": "G001",
+            "full_name": "Alice Brown",
+            "email": "alice@example.com",
+            "reservation_ids": [
+                "R001"
+            ]
+        },
+        {
+            "guest_id": "G002",
+            "full_name": "Bob Miller",
+            "email": "bob@example.com",
+            "reservation_ids": []
+        }
+    ],
+    "reservations": [
+        {
+            "reservation_id": "R001",
+            "room_number": "202",
+            "guest_id": "G001",
+            "check_in": "2026-05-01",
+            "check_out": "2026-05-05",
+            "created_at": "2026-04-26T17:11:12.534256",
+            "cancelled_at": null
+        }
+    ]
+}
