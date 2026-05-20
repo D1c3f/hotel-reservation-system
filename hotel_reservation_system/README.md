@@ -28,5 +28,5 @@ The program demonstrates the following actions:
 ## 3. Conclusions
 This coursework achieved the goal of creating a Python-based Hotel Reservation System using object-oriented programming. The application demonstrates all four OOP pillars, file handling, unit testing, and a design pattern. In the future, the system could be extended with a graphical interface, date availability checks, and payment integration.
 
-## 3. Author
+## 4. Author
 Gabriel Janisevski EDIF 25/2
